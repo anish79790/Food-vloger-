@@ -1,0 +1,6 @@
+{
+  "name": "Chaat, Camera, Action! — Food Vlogger Life",
+  "description": "Live the journey of an Indian street food vlogger starting from your bedroom studio: accept food stall offers, trade real-time comedy dialogues with street vendors, go viral, and grow from 0 to 100K+ followers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

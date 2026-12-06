@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #111318;
+    color: #F4F1EA;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gtaKenBurnsA {
+  0% {
+    transform: scale(1.04) translate3d(-1.5%, 0%, 0);
+  }
+  100% {
+    transform: scale(1.14) translate3d(1.5%, -1%, 0);
+  }
+}
+
+@keyframes gtaKenBurnsB {
+  0% {
+    transform: scale(1.12) translate3d(1.5%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.04) translate3d(-1.2%, 0.8%, 0);
+  }
+}
+
+@keyframes gtaKenBurnsC {
+  0% {
+    transform: scale(1.05) translate3d(0%, 1%, 0);
+  }
+  100% {
+    transform: scale(1.15) translate3d(-1.2%, -1.2%, 0);
+  }
+}
+
+.gta-kenburns-a {
+  animation: gtaKenBurnsA 6.5s ease-out forwards;
+  will-change: transform;
+}
+
+.gta-kenburns-b {
+  animation: gtaKenBurnsB 6.5s ease-out forwards;
+  will-change: transform;
+}
+
+.gta-kenburns-c {
+  animation: gtaKenBurnsC 6.5s ease-out forwards;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
